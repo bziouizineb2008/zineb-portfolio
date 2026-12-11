@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #201b17;
+  background: #fcfaf6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  scroll-behavior: smooth;
+  --paper: #fcfaf6;
+  --paper-deep: #f7f3eb;
+  --ink: #201b17;
+  --muted: #77716a;
+  --rust: #bd5933;
+  --rust-dark: #702817;
+  --line: #e9e1d5;
+  --green: #6d8150;
+  --serif: 'Playfair Display', Georgia, serif;
+  --mono: 'DM Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; scroll-padding-top: 84px; }
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+
+body, button, a { font-family: 'DM Sans', sans-serif; }
+
+button, a { -webkit-tap-highlight-color: transparent; }
+
+a { color: inherit; text-decoration: none; }
+
+button { color: inherit; }
+
+img { display: block; max-width: 100%; }
+
+::selection { color: #fffaf5; background: var(--rust); }
+
+:focus-visible { outline: 3px solid #d27550; outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
